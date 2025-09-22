@@ -1,6 +1,6 @@
 BUILD_DIR?=build
 BIN_DIR?=bin
-GRAMMAR?=Latte.cf
+GRAMMAR?=syntax.cf
 GHC_BIN=ghc
 
 all:
